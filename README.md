@@ -29,6 +29,17 @@ mobiDex opens the game archive that ships with every Star Citizen install (`Data
 
 It only **reads** your game files. It never changes them, never connects to the game's servers and doesn't need the game to be running.
 
+## Regarding open source
+At this time the project is closed source while in beta, once the project hits 1.0, the project will be made open.
+I 100% understand all the concerns and criticisms surrounding my choice to keep the project closed source till then.
+You don't know me and have no reason to trust the software, especially given that it is vibe coded.
+The current plan is to hit 1.0 as early as possible in Q1 2027, so I hope you come back then to give it a try.
+
+As for the legality of the software, it does not contain any files belonging to CIG, it only reads what you already have (Data.p4k) and does not edit the files, it only reads them.
+As for exporting the files, this is for educational use only. NOT for commercial use.
+All files still belong to CIG and are not to be sold.
+While the project does not break any laws, CIG may always request the project to be taken down at any time, and I would comply with that request if ever received, but given that this project is nothing new and there are plenty of tools for extracting the game files out there, one of which this project is made possible by (StarBreaker) it is uncertain if they would ever take the project down.
+
 ## Download
 
 1. Go to **[Releases](../../releases/latest)** and download the latest `mobiDex-x.y.z.zip`.
